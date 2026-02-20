@@ -44,3 +44,25 @@ body {
     text-decoration: none;
     color: inherit;
 }
+
+.site-main {
+    padding: 24px 0;
+}
+
+.section {
+    padding: 18px 0;
+}
+
+.cards {
+    list-style: none;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+    gap: 12px;
+    margin-top: 12px;
+}
+
+.card {
+    padding: 12px;
+    border: 1px solid #ddd;
+    border-radius: 10px;
+}
