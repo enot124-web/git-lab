@@ -11,4 +11,36 @@
 
 body {
     font-family: "Sixtyfour Convergence", system-ui, sans-serif;
+    line-height: 1.4;
+}
+
+.container {
+    width: min(1000px, 92%);
+    margin: 0 auto;
+}
+
+.site-header {
+    padding: 16px 0;
+    border-bottom: 1px solid #ddd;
+}
+
+.site-header .container {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 16px;
+}
+
+.logo {
+    font-size: 20px;
+}
+
+.nav {
+    display: flex;
+    gap: 12px;
+}
+
+.nav a {
+    text-decoration: none;
+    color: inherit;
 }
